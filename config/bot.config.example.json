@@ -1,0 +1,13 @@
+{
+  "routes": {
+    "dashboard": "/",
+    "drafts": "/posts?status=draft"
+  },
+  "selectors": {
+    "draftRows": "table tbody tr",
+    "draftTitle": "td:first-child",
+    "draftActionsMenu": "button[aria-label='Actions']",
+    "archiveAction": "text=Archive",
+    "confirmArchive": "button:has-text('Archive')"
+  }
+}
